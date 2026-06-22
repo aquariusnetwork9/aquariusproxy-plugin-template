@@ -3,7 +3,7 @@ import java.io.File
 plugins {
     java
     // Bundles the plugin (and any dependencies you choose to shade) into a single jar
-    id("com.gradleup.shadow") version "9.4.1"
+    id("com.gradleup.shadow") version "9.4.2"
 }
 
 group = providers.gradleProperty("maven_group").get()
